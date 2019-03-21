@@ -1,3 +1,11 @@
+# 21/03/2019
+## Vad har jag gjort idag?
+Idag så har jag blivit helt klar med min header (förutom animation för sökbar) genom att positionera alla ikoner rätt. Jag har också påbörjat arbete på main-delen då har jag utvecklat en struktur för hur jag ska presentera content på huvudsidan på mobilen.
+## Vad för problem har jag stött på idag?
+Jag har fortfarande haft stora problem med att positionera saker, men lyckades lösa dem och lärde mig något. Jag har också haft problem med att handskas med bilder och "overflow: hidden" då det fortfarande finns många aspekter av det jag inte förstår.
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag bli klar med min huvudsida med content och allt och förhoppningsvis komma till väga på min hamburgarmeny.
+
 # 14/03/2019
 ## Vad har jag gjort idag?
 Idag så har jag blivit klar med xd-sketchen och skapat en mycket vacker mapp-struktur där PSD-filerna INTE är en del av siten. Jag har också påbörjat den första mobilsidan genom att påbörja (och nästan avsluta) arbetet på sidans header.
