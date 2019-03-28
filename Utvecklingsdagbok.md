@@ -1,3 +1,11 @@
+# 28/03/2019
+## Vad har jag gjort idag?
+Idag så har jag blivit klar med main-delen av mobilsidans front-page, lade till bilder samt inforuter framför produkter samt fixade problem med width. Jag har också lagt en grund för att sedan kunna implementera en hamburgarmeny. Optimerade också bilderna så att mindre var tvunget att laddas in.
+## Vad för problem har jag stött på idag?
+Jag har haft stora problem med att inspektorn slumpmässigt zoomar in och ut och ändrar perspektivet på föremål helt. Jag har också haft det mycket svårt med att centrera saker (fortfarande) och CSS är generellt ett helvete då det kommer upp slumpmässiga margins även fast man har helt klart definierat margin som 0.
+## Vad ska jag göra nästa gång?
+Det blir ingen riktig nästa gång, men jag har fortfarande 80% av mitt projekt att göra. Åherregud.
+
 # 21/03/2019
 ## Vad har jag gjort idag?
 Idag så har jag blivit helt klar med min header (förutom animation för sökbar) genom att positionera alla ikoner rätt. Jag har också påbörjat arbete på main-delen då har jag utvecklat en struktur för hur jag ska presentera content på huvudsidan på mobilen.
